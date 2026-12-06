@@ -1,0 +1,57 @@
+/* =========================================
+   MINTORA - SAFE THEME OVERRIDES
+   Does not modify component JSX
+========================================= */
+
+/* Page background */
+html[data-mintora-theme] body,
+html[data-mintora-theme] #root {
+  background-color: var(--mintora-page) !important;
+  color: var(--mintora-text) !important;
+}
+
+/* Main page backgrounds */
+[data-mintora-theme] [class*="bg-[#F8F7F2]"] {
+  background-color: var(--mintora-page) !important;
+}
+
+/* Forest green surfaces */
+[data-mintora-theme] [class*="bg-[#143D32]"] {
+  background-color: var(--mintora-primary) !important;
+}
+
+/* Lime surfaces */
+[data-mintora-theme] [class*="bg-[#D7F36A]"] {
+  background-color: var(--mintora-accent) !important;
+}
+
+/* Sage surfaces */
+[data-mintora-theme] [class*="bg-[#72A58B]"] {
+  background-color: var(--mintora-secondary) !important;
+}
+
+/* Text colors */
+[data-mintora-theme] [class*="text-[#143D32]"] {
+  color: var(--mintora-primary) !important;
+}
+
+[data-mintora-theme] [class*="text-[#72A58B]"] {
+  color: var(--mintora-muted) !important;
+}
+
+/* Borders */
+[data-mintora-theme] [class*="border-[#"] {
+  border-color: var(--mintora-border) !important;
+}
+
+/* Sidebar */
+[data-mintora-theme] [class*="bg-[#143D32]"] {
+  background-color: var(--mintora-sidebar) !important;
+}
+
+/* Smooth theme transitions */
+[data-mintora-theme] * {
+  transition-property: background-color, color, border-color;
+  transition-duration: 0.25s;
+  transition-timing-function: ease;
+}

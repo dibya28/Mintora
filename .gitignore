@@ -1,0 +1,25 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/application.properties
+**/application-local.properties
+**/secrets/
+**/firebase-service-account.json
+
+# Dependencies and build output
+**/node_modules/
+**/target/
+**/dist/
+**/build/
+
+# Git and IDE metadata
+**/.git/
+**/.idea/
+.vscode/
+*.iml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
